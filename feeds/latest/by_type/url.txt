@@ -1,3 +1,4 @@
+https://cybersecurity.acidripp.com/feed/malware/hashes.txt;Active
 https://lists.blocklist.de/lists/all.txt;Active
 https://lists.blocklist.de/lists/ssh.txt;Active
 https://spydisec.com
