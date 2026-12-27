@@ -6,8 +6,8 @@
 
 | Field | Value |
 |---|---|
-| **Last updated** | `2026-12-27T05:12:12Z` |
-| **Total unique IOCs** | `106,331` if isinstance(total, int) else `106331` |
+| **Last updated** | `2026-12-27T12:56:13Z` |
+| **Total unique IOCs** | `154,196` if isinstance(total, int) else `154196` |
 
 ## Download
 
