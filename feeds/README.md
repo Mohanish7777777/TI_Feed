@@ -6,8 +6,8 @@
 
 | Field | Value |
 |---|---|
-| **Last updated** | `2026-12-29T23:19:51Z` |
-| **Total unique IOCs** | `154,864` if isinstance(total, int) else `154864` |
+| **Last updated** | `2026-12-30T05:47:43Z` |
+| **Total unique IOCs** | `150,472` if isinstance(total, int) else `150472` |
 
 ## Download
 
@@ -23,10 +23,10 @@
 
 ## Archives (last 7 days)
 
+- [2026-12-30](archive/2026-12-30/master_feed.json)
 - [2026-12-29](archive/2026-12-29/master_feed.json)
 - [2026-12-28](archive/2026-12-28/master_feed.json)
 - [2026-12-27](archive/2026-12-27/master_feed.json)
 - [2026-12-26](archive/2026-12-26/master_feed.json)
 - [2026-12-25](archive/2026-12-25/master_feed.json)
 - [2026-12-24](archive/2026-12-24/master_feed.json)
-- [2026-12-23](archive/2026-12-23/master_feed.json)
